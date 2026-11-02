@@ -1,0 +1,13 @@
+{
+  "name": "ethereum-cloud-blockchain-assignment4",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "truffle compile --all",
+    "test": "truffle test --network test",
+    "test:scanner": "node --test test-node/*.test.js",
+    "scan": "node scripts/first-contract.js"
+  },
+  "dependencies": {"web3": "4.16.0", "dotenv": "16.4.7"},
+  "devDependencies": {"truffle": "5.11.5", "ganache": "7.9.2", "solc": "0.5.1", "truffle-assertions": "0.9.2"}
+}

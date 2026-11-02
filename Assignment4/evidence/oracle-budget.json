@@ -1,0 +1,15 @@
+{
+  "retrieved_at": "2026-11-02T07:55:58.231720+00:00",
+  "fee_source": "https://etherscan.io/chart/avg-txfee-usd",
+  "fee_date": "Sunday, November 1, 2026",
+  "average_fee_usd": 0.1,
+  "average_fee_eth": "0.0000459173460330185 Eth",
+  "blocktime_source": "https://etherscan.io/chart/blocktime",
+  "blocktime_raw": "{y : 12.03, formattedValue : '12.03', dt : 'Sunday, November 1, 2026', }",
+  "average_block_time_seconds": 12.03,
+  "daily_budget_usd": 10,
+  "estimated_blocks_per_day": 7182.044887780549,
+  "max_updates_per_day": 100,
+  "minimum_integer_block_interval": 72,
+  "estimated_daily_cost_usd": 10.0
+}

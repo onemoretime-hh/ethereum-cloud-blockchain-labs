@@ -1,0 +1,88 @@
+This version of µWS is not compatible with your Node.js build:
+
+Error: Cannot find module '../binaries/uws_win32_x64_137.node'
+Require stack:
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\@trufflesuite+uws-js-unofficial@20.30.0-unofficial.0\node_modules\@trufflesuite\uws-js-unofficial\src\uws.js
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\ganache@7.9.1\node_modules\ganache\dist\node\core.js
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\truffle@5.11.5_bufferutil@4_fff7eb3184eb0177bb5ea21a5f649502\node_modules\truffle\build\migrate.bundled.js
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\original-require@1.0.1\node_modules\original-require\index.js
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\truffle@5.11.5_bufferutil@4_fff7eb3184eb0177bb5ea21a5f649502\node_modules\truffle\build\cli.bundled.js
+Falling back to a NodeJS implementation; performance may be degraded.
+
+
+
+Compiling your contracts...
+===========================
+> Compiling .\contracts\ERC20.sol
+> Compiling .\contracts\FixedVoting.sol
+> Compiling .\contracts\FlawedVoting.sol
+> Compiling .\contracts\Migrations.sol
+> Compiling .\contracts\SafeMath.sol
+> Compiling .\contracts\XYZCoin.sol
+> Artifacts written to D:\本科课程\区块链\Assignment4\build\contracts
+> Compiled successfully using:
+   - solc: 0.5.1+commit.c8a2cb62.Emscripten.clang
+
+
+Starting migrations...
+======================
+> Network name:    'development'
+> Network id:      5777
+> Block gas limit: 6721975 (0x6691b7)
+
+
+1_initial_migration.js
+======================
+
+   Deploying 'Migrations'
+   ----------------------
+   > transaction hash:    0xf21eb90c32fa0a42eaac867ac690b9457dc844d2d6956092efb7f10238a3450e
+- Blocks: 0            Seconds: 0
+   > Blocks: 0            Seconds: 0
+   > contract address:    0x8c14a390EB1aB076dB4770A924Af6e7e045dbFAf
+   > block number:        1
+   > block timestamp:     1793606533
+   > account:             0xED7B9669B6836a7C1Dd5Cc0dDa49D56007dDc168
+   > balance:             99.999421433875
+   > gas used:            171427 (0x29da3)
+   > gas price:           3.375 gwei
+   > value sent:          0 ETH
+   > total cost:          0.000578566125 ETH
+
+- Saving migration to chain.
+   > Saving migration to chain.
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:      0.000578566125 ETH
+
+
+2_xyz_coin.js
+=============
+
+   Deploying 'XYZCoin'
+   -------------------
+   > transaction hash:    0x721c8a8f803cdb2f942011135b73035d70ac7201126dd82db3ebfe809e452570
+- Blocks: 0            Seconds: 0
+   > Blocks: 0            Seconds: 0
+   > contract address:    0x6B956fc0DaE6D7e5c7FD439d18c9008d8A181851
+   > block number:        3
+   > block timestamp:     1793606533
+   > account:             0xED7B9669B6836a7C1Dd5Cc0dDa49D56007dDc168
+   > balance:             99.99729000331311358
+   > gas used:            624070 (0x985c6)
+   > gas price:           3.176112408 gwei
+   > value sent:          0 ETH
+   > total cost:          0.00198211647046056 ETH
+
+- Saving migration to chain.
+   > Saving migration to chain.
+   > Saving artifacts
+   -------------------------------------
+   > Total cost:     0.00198211647046056 ETH
+
+Summary
+=======
+> Total deployments:   2
+> Final cost:          0.00256068259546056 ETH
+
+

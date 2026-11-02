@@ -1,0 +1,52 @@
+This version of µWS is not compatible with your Node.js build:
+
+Error: Cannot find module '../binaries/uws_win32_x64_137.node'
+Require stack:
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\@trufflesuite+uws-js-unofficial@20.30.0-unofficial.0\node_modules\@trufflesuite\uws-js-unofficial\src\uws.js
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\ganache@7.9.1\node_modules\ganache\dist\node\core.js
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\truffle@5.11.5_bufferutil@4_fff7eb3184eb0177bb5ea21a5f649502\node_modules\truffle\build\test.bundled.js
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\original-require@1.0.1\node_modules\original-require\index.js
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\truffle@5.11.5_bufferutil@4_fff7eb3184eb0177bb5ea21a5f649502\node_modules\truffle\build\cli.bundled.js
+Falling back to a NodeJS implementation; performance may be degraded.
+
+
+Using network 'test'.
+
+
+Compiling your contracts...
+===========================
+> Compiling .\contracts\ERC20.sol
+> Compiling .\contracts\FixedVoting.sol
+> Compiling .\contracts\FlawedVoting.sol
+> Compiling .\contracts\Migrations.sol
+> Compiling .\contracts\SafeMath.sol
+> Compiling .\contracts\XYZCoin.sol
+> Artifacts written to C:\Users\lenovo\AppData\Local\Temp\test--50532-b6Q25ILg9YXR
+> Compiled successfully using:
+   - solc: 0.5.1+commit.c8a2cb62.Emscripten.clang
+
+[0m[0m
+[0m  Contract: Voting arithmetic regression[0m
+  [32m  √[0m[90m reproduces zero-credit voting and theft in the original contract[0m[31m (204ms)[0m
+  [32m  √[0m[90m rejects voting without credits in the fixed contract[0m[31m (196ms)[0m
+  [32m  √[0m[90m supports buying, voting, refunding unspent votes, and ending[0m[31m (275ms)[0m
+
+[0m  Contract: XYZCoin[0m
+  [32m  √[0m[90m sets name, symbol, decimals and total supply[0m
+  [32m  √[0m[90m allocates the complete initial supply to the creator[0m
+  [32m  √[0m[90m transfers tokens and fires Transfer[0m[33m (60ms)[0m
+  [32m  √[0m[90m sets and reads allowance and fires Approval[0m
+  [32m  √[0m[90m transfers on behalf of the owner and reduces allowance[0m[31m (94ms)[0m
+  [32m  √[0m[90m rejects a transfer with insufficient balance without changing state[0m
+  [32m  √[0m[90m rejects a positive transferFrom without authorization[0m
+  [32m  √[0m[90m rejects spending beyond the allowance[0m[33m (43ms)[0m
+  [32m  √[0m[90m rejects transferFrom above balance even with sufficient allowance[0m[33m (49ms)[0m
+  [32m  √[0m[90m fires Transfer for a zero transfer from an empty account[0m[31m (113ms)[0m
+  [32m  √[0m[90m fires Transfer for a zero transferFrom with a zero allowance[0m[31m (126ms)[0m
+  [32m  √[0m[90m overwrites and revokes an allowance including Approval for zero[0m[31m (86ms)[0m
+  [32m  √[0m[90m preserves balance and supply on a self transfer[0m[31m (119ms)[0m
+  [32m  √[0m[90m rejects transfers to the zero address[0m[33m (65ms)[0m
+
+
+[92m [0m[32m 17 passing[0m[90m (2s)[0m
+

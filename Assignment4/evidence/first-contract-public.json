@@ -1,0 +1,25 @@
+{
+  "chainId": 1,
+  "providerHost": "eth.drpc.org",
+  "scannedFrom": 0,
+  "resumedAt": 0,
+  "scannedThrough": 46402,
+  "retrievedAt": "2026-11-02T08:12:46.890Z",
+  "elapsedSeconds": 888.055,
+  "result": {
+    "blockNumber": 46402,
+    "transactionHash": "0x6c929e1c3d860ee225d7f3a7addf9e3f740603d243260536dfa2f3cf02b51de4",
+    "transactionIndex": 0,
+    "from": "0xa1e4380a3b1f749673e270229993ee55f35663b4",
+    "to": null
+  },
+  "scope": "Ascending scan from genesis",
+  "receipt": {
+    "contractAddress": "0x9a049f5d18c239efaa258af9f3e7002949a977a0",
+    "blockNumber": 46402,
+    "status": null,
+    "postStateRoot": null,
+    "statusMeaning": "Pre-Byzantium receipt: no EIP-658 execution status. A provider-synthesized 0 is not proof of failure."
+  },
+  "receiptCheckedAt": "2026-11-02T08:14:29.055Z"
+}

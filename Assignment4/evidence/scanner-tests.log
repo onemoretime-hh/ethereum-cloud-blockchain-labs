@@ -1,0 +1,19 @@
+✔ pre-Byzantium receipts have a state root rather than an execution status (1.1781ms)
+✔ does not mistake a provider-synthesized zero for a pre-Byzantium failure (0.2141ms)
+✔ preserves a post-Byzantium failure status (0.1658ms)
+✔ preserves a post-Byzantium success status (0.1477ms)
+✔ returns the earliest block even when later requests finish first (31.8994ms)
+✔ does not confuse the zero address or missing to with a null recipient (0.5607ms)
+✔ returns the first creation by transaction index within a block (0.2798ms)
+✔ propagates a permanent RPC failure rather than skipping a block (0.9478ms)
+✔ treats an unavailable block as an error (0.4159ms)
+✔ retries transient failures and checkpoints completed windows only (4.5347ms)
+✔ rejects invalid ranges and concurrency (0.4884ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 238.2693

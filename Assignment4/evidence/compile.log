@@ -1,0 +1,24 @@
+This version of µWS is not compatible with your Node.js build:
+
+Error: Cannot find module '../binaries/uws_win32_x64_137.node'
+Require stack:
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\@trufflesuite+uws-js-unofficial@20.30.0-unofficial.0\node_modules\@trufflesuite\uws-js-unofficial\src\uws.js
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\ganache@7.9.2\node_modules\ganache\dist\node\core.js
+- D:\本科课程\区块链\Assignment4\truffle-config.js
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\original-require@1.0.1\node_modules\original-require\index.js
+- D:\本科课程\区块链\Assignment4\node_modules\.pnpm\truffle@5.11.5_bufferutil@4_fff7eb3184eb0177bb5ea21a5f649502\node_modules\truffle\build\cli.bundled.js
+Falling back to a NodeJS implementation; performance may be degraded.
+
+
+
+Compiling your contracts...
+===========================
+> Compiling .\contracts\ERC20.sol
+> Compiling .\contracts\FixedVoting.sol
+> Compiling .\contracts\FlawedVoting.sol
+> Compiling .\contracts\Migrations.sol
+> Compiling .\contracts\SafeMath.sol
+> Compiling .\contracts\XYZCoin.sol
+> Artifacts written to D:\本科课程\区块链\Assignment4\build\contracts
+> Compiled successfully using:
+   - solc: 0.5.1+commit.c8a2cb62.Emscripten.clang

@@ -1,0 +1,24 @@
+{
+  "chainId": 1,
+  "providerHost": "mainnet.infura.io",
+  "scannedFrom": 46147,
+  "resumedAt": 46401,
+  "scannedThrough": 46402,
+  "retrievedAt": "2026-11-02T08:13:54.743Z",
+  "elapsedSeconds": 1.434,
+  "result": {
+    "blockNumber": 46402,
+    "transactionHash": "0x6c929e1c3d860ee225d7f3a7addf9e3f740603d243260536dfa2f3cf02b51de4",
+    "transactionIndex": 0,
+    "from": "0xa1e4380a3b1f749673e270229993ee55f35663b4",
+    "to": null
+  },
+  "scope": "Bounded range only; does not independently prove global earliest",
+  "receipt": {
+    "contractAddress": "0x9a049f5d18c239efaa258af9f3e7002949a977a0",
+    "blockNumber": 46402,
+    "status": null,
+    "postStateRoot": "0x202fdc79415e532f84009d8d5836ec3bb09d3dd75220eab0092603aa53bb2046",
+    "statusMeaning": "Pre-Byzantium receipt: no EIP-658 execution status. A provider-synthesized 0 is not proof of failure."
+  }
+}
