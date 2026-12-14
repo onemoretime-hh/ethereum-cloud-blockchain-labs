@@ -1,0 +1,5 @@
+{
+  "name":"lab5-cloud-casino", "version":"1.0.0", "private":true,
+  "scripts":{"start":"node server.js","test":"node --test test.js"},
+  "dependencies":{"ganache":"7.9.2","solc":"0.8.28","ethers":"6.15.0"}
+}

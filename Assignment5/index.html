@@ -1,0 +1,33 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Number Pool • Lab 05</title>
+<style>
+body{background:#102b30;color:#faf4e7;font:17px/1.55 system-ui;margin:8vh auto;padding:0 6%;max-width:720px}h1{font:normal 56px Georgia;margin:18px 0}small,output{color:#9be6cc}button{font:inherit;border:1px solid #89afa9;background:transparent;color:inherit;border-radius:8px;padding:10px 14px;cursor:pointer;margin:4px}button:hover,button[aria-pressed=true]{background:#ade9c7;color:#102b30}button:disabled{opacity:.45;cursor:default}section{border-block:1px solid #48706b;padding:22px 0;margin:20px 0}#choices{display:grid;grid-template-columns:repeat(5,1fr)}p,small{overflow-wrap:anywhere}output{display:block;margin:12px 0}
+</style>
+<small id="network"></small><h1>Number Pool</h1><p>Pick 1–10. Each player stakes 0.01 test ETH. After 100 bets, matches split the pool equally.</p>
+<section><strong id="summary"></strong><p id="choices"></p>
+<button id="bet">Place bet</button><button id="fill">Fill with test players</button><button id="settle">Draw</button><button id="claim">Claim</button></section>
+<output id="status" aria-live="polite"></output><p id="history"></p><small id="contract"></small>
+<script>
+const el=id=>document.getElementById(id);let pick=1;
+for(let value=1;value<=10;value++){
+ const button=document.createElement('button');button.textContent=value;
+ button.onclick=()=>{pick=value;for(const item of el('choices').children)item.setAttribute('aria-pressed',item===button)};
+ el('choices').append(button);
+}
+el('choices').firstChild.click();
+const actions=['bet','fill','settle','claim'];
+async function run(action){
+ actions.forEach(key=>el(key).disabled=true);el('status').textContent='Reading transaction state…';
+ try{
+ const response=await fetch('/'+action+'?number='+pick,{method:action==='state'?'GET':'POST',headers:{'X-Lab':'5'}});
+ const data=await response.json();if(!response.ok)throw Error(data.error);
+ el('network').textContent=`${data.profile.toUpperCase()} PROFILE  /  PRIVATE EVM ${data.chainId}`;
+ el('summary').textContent=`Round ${data.round}   ·   ${data.count}/100 bets   ·   ${data.pot} test ETH`;
+ el('status').textContent=`Available to claim: ${data.credit} test ETH`;
+ el('contract').textContent=`Contract ${data.address}`;
+ const last=data.result;if(last)el('history').textContent=`Round ${last.round}: #${last.number} won. ${last.winners} winners shared ${last.pool} test ETH. Rollover: ${data.carry}.`;
+ el('bet').disabled=data.count!==0;el('fill').disabled=!data.count||data.count===100;el('settle').disabled=data.count!==100;el('claim').disabled=Number(data.credit)===0;
+ }catch(error){el('status').textContent=error.message+' Reload to refresh.'}
+}
+actions.forEach(key=>el(key).onclick=()=>run(key));run('state');
+</script></html>

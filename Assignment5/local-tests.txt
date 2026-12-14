@@ -1,0 +1,24 @@
+TAP version 13
+# {"profile":"aws","id":51001,"address":"0xd04e477b9CA26Cb0b6Bb3473e08F9f0B4ebCE021","round":1,"number":10,"pool":"1.0","winners":10,"tx":"0x15944c5c44155a50473c704c01d8b34854f82f892b35260c6a9fa83dc0f944a6","paid":"0.1","nextRound":2}
+# Subtest: aws local HTTP and private EVM
+ok 1 - aws local HTTP and private EVM
+  ---
+  duration_ms: 2814.1278
+  type: 'test'
+  ...
+# {"profile":"azure","id":51002,"address":"0x61C839fA93abFE3Cab7354D4f655685787F43322","round":1,"number":5,"pool":"1.0","winners":10,"tx":"0xa38d95549a52c793230bc45d68ae617a877712606176833af652ee9966297a47","paid":"0.1","nextRound":2}
+# Subtest: azure local HTTP and private EVM
+ok 2 - azure local HTTP and private EVM
+  ---
+  duration_ms: 2345.0399
+  type: 'test'
+  ...
+1..2
+# tests 2
+# suites 0
+# pass 2
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 6658.7172
